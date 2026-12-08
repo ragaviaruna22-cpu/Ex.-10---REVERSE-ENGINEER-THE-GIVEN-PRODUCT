@@ -31,12 +31,16 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1600" height="838" alt="image" src="https://github.com/user-attachments/assets/ecf6e2b2-b795-4dc0-9922-3b855c54ef61" />
+<img width="1533" height="813" alt="image" src="https://github.com/user-attachments/assets/f628d191-8be2-451b-a6be-b87b72d3e154" />
+<img width="1481" height="771" alt="image" src="https://github.com/user-attachments/assets/86e1b2b2-9a84-494b-9b3b-381a8ff606c6" />
 
 ### Output:
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/d928eeed-c097-43a3-b1c5-a8d87d0e1ecd" />
 
 
-### Name:
-### Register Number:
+### Name: Ragavi S
+### Register Number: 26014237
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
